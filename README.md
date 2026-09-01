@@ -1,15 +1,16 @@
 ## ✨ Sobre mim
 
-Olá! Eu sou Vitória Silva 👋
+Olá! Eu sou Vitória Silva.
 
-🔐 Em formação em Cibersegurança.
+Profissional em formação em Cibersegurança, atualmente estudando fundamentos de redes, segurança da informação, Git e GitHub.
 
-🎨 Pós-graduada em UX (User Experience).
+Tenho experiência em Social Media, área na qual desenvolvi habilidades em comunicação, criatividade, organização e resolução de problemas.
 
-📱 Experiência em Social Media, unindo comunicação, criatividade e resolução de problemas.
+Atualmente, estou construindo meu portfólio técnico por meio de estudos e projetos práticos, utilizando ferramentas como Cisco Packet Tracer, Git e GitHub.
 
-📚 Atualmente estudando Introdução à Cibersegurança e Git/GitHub, enquanto construo meu portfólio técnico e documento minha jornada de aprendizado.
+Aqui compartilho meus projetos, aprendizados, desafios e evolução na área de tecnologia.
 
-🚀 Compartilhando projetos, desafios e evolução profissional na área de tecnologia.
+Meu objetivo é transformar conhecimento em prática e construir minha carreira em Cibersegurança.
 
-✨ Um commit de cada vez, transformando conhecimento em prática.
+Um projeto de cada vez.
+
